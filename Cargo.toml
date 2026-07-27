@@ -1,0 +1,17 @@
+[package]
+name = "anagram-grouper"
+version = "0.1.0"
+edition = "2021"
+authors = ["araangels"]
+description = "Group words from a word list into anagram classes"
+license = "MIT"
+
+[lib]
+name = "anagram_grouper"
+path = "src/lib.rs"
+
+[[bin]]
+name = "anagram"
+path = "src/main.rs"
+
+[dependencies]
